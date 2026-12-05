@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b2d">
+  <meta name="description" content="Tax, GST, accounting and business documentation consultancy in New Delhi. Contact Mohit Prasad to discuss your requirement.">
+  <title>Mohit Prasad | Tax & Business Consultancy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#101b2d;--navy2:#172944;--blue:#4779df;--cyan:#67d8d0;--ink:#172235;--muted:#68758a;--bg:#f4f7fb;--white:#fff;--line:#e6ebf2;--shadow:0 18px 55px rgba(21,39,69,.10)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{font-family:"DM Sans",sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    button,input,select,textarea{font:inherit}
+    .container{width:min(1160px,calc(100% - 40px));margin:auto}
+    .top{position:sticky;top:0;z-index:50;background:rgba(13,24,41,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px;color:#fff}
+    .brand{display:flex;align-items:center;gap:11px;font:800 1rem Manrope,sans-serif;letter-spacing:.1px}
+    .brand-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:linear-gradient(135deg,var(--cyan),#a5eee7);color:#102034;font-weight:800}
+    .brand small{display:block;color:#aab8cc;font:500 .66rem "DM Sans";letter-spacing:1.5px;text-transform:uppercase}
+    .navlinks{display:flex;align-items:center;gap:27px;list-style:none}
+    .navlinks a{color:#d4deed;font-size:.88rem}
+    .navlinks a:hover{color:var(--cyan)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 21px;border-radius:999px;font-weight:700;border:1px solid transparent;transition:.2s;cursor:pointer}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px #07101d25}
+    .btn-light{background:#fff;color:var(--navy)}
+    .btn-primary{background:linear-gradient(110deg,var(--cyan),#a4eee6);color:#102034}
+    .btn-dark{background:var(--navy);color:#fff}
+    .btn-outline{border-color:#cbd5e3;color:var(--ink);background:transparent}
+    .menu{display:none;background:transparent;color:white;border:1px solid #ffffff40;padding:8px 12px;border-radius:10px}
+    .hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(circle at 83% 24%,#4779df55,transparent 28%),radial-gradient(circle at 12% 100%,#67d8d033,transparent 32%),linear-gradient(125deg,#0b1423,#172b48)}
+    .hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0c 1px,transparent 1px),linear-gradient(90deg,#ffffff0c 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(#000,transparent 90%)}
+    .hero-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center;padding:95px 0 105px}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;color:#168b88;font-size:.74rem;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+    .hero .eyebrow{color:var(--cyan)}
+    .eyebrow:before{content:"";width:25px;height:2px;background:currentColor}
+    h1,h2,h3{font-family:Manrope,sans-serif}
+    h1{font-size:clamp(2.7rem,5.6vw,5rem);line-height:1.08;letter-spacing:-2.5px;margin:20px 0}
+    h1 span{color:var(--cyan)}
+    .hero-copy{max-width:610px;color:#c2cede;font-size:1.08rem}
+    .actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:29px}
+    .hero-meta{margin-top:25px;color:#a7b5c9;font-size:.85rem}
+    .hero-card{padding:28px;border:1px solid #ffffff26;border-radius:24px;background:#ffffff0d;backdrop-filter:blur(12px);box-shadow:0 25px 70px #0003}
+    .hero-card-top{display:flex;justify-content:space-between;color:#aebdd1;font-size:.75rem;letter-spacing:1px}
+    .hero-card h2{font-size:1.4rem;margin:22px 0 14px}
+    .hero-service{display:flex;gap:14px;align-items:center;padding:15px 0;border-top:1px solid #ffffff20}
+    .hero-service i{font-style:normal;display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:#67d8d022;color:var(--cyan);font-size:1.2rem}
+    .hero-service strong{display:block;font-size:.93rem}
+    .hero-service small{color:#aebdd1}
+    .trust-strip{background:#fff;border-bottom:1px solid var(--line)}
+    .trust-grid{display:grid;grid-template-columns:repeat(4,1fr);padding:22px 0;gap:15px}
+    .trust-item{text-align:center;color:#4c5a70;font-size:.88rem;font-weight:700}
+    .trust-item span{display:block;color:#168b88;font-size:1.25rem;margin-bottom:3px}
+    .section{padding:88px 0}
+    .heading{text-align:center;max-width:700px;margin:0 auto 45px}
+    .heading h2{font-size:clamp(2rem,4vw,3rem);line-height:1.16;letter-spacing:-1.3px;margin:12px 0}
+    .heading p{color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:center}
+    .about-visual{min-height:360px;border-radius:25px;padding:32px;color:white;background:radial-gradient(circle at 80% 18%,#67d8d055,transparent 30%),linear-gradient(145deg,#1a3152,#0c1728);box-shadow:var(--shadow);display:flex;flex-direction:column;justify-content:space-between}
+    .about-visual .big{font:800 5rem Manrope;color:#ffffff18;line-height:1}
+    .about-visual h3{font-size:2rem;line-height:1.2;max-width:320px}
+    .about-visual p{color:#c2cede;max-width:330px}
+    .about-copy h2{font-size:clamp(2rem,4vw,2.7rem);line-height:1.16;margin:12px 0 18px}
+    .about-copy p{color:var(--muted);margin:0 0 14px}
+    .ticks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:23px;list-style:none}
+    .ticks li{font-size:.9rem;font-weight:700;color:#344158}
+    .ticks li:before{content:"✓";display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#dff6f1;color:#087e78;margin-right:8px}
+    .services{background:#fff}
+    .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service{border:1px solid var(--line);border-radius:19px;padding:25px;background:#fff;transition:.25s}
+    .service:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c8d8f5}
+    .service-icon{width:49px;height:49px;border-radius:14px;background:#edf3ff;color:#376bd0;display:grid;place-items:center;font-size:1.25rem;margin-bottom:18px}
+    .service h3{font-size:1.08rem;margin-bottom:8px}
+    .service p{color:var(--muted);font-size:.9rem;min-height:70px}
+    .service a{display:inline-block;color:#376bd0;font-weight:800;font-size:.85rem;margin-top:14px}
+    .why{background:#eef3fa}
+    .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+    .why-card{background:#fff;border:1px solid #e6ebf2;border-radius:17px;padding:23px}
+    .why-card b{display:block;font:800 1rem Manrope;margin:10px 0 6px}
+    .why-card p{font-size:.87rem;color:var(--muted)}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .step{padding:26px;border-radius:18px;background:#fff;border:1px solid var(--line)}
+    .num{display:grid;place-items:center;width:39px;height:39px;border-radius:12px;background:#eaf1ff;color:#376bd0;font-weight:800;margin-bottom:17px}
+    .step h3{font-size:1.05rem;margin-bottom:7px}
+    .step p{color:var(--muted);font-size:.9rem}
+    .docs{background:#fff}
+    .docs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .doc{border:1px solid var(--line);border-radius:17px;padding:23px}
+    .doc h3{font-size:1rem;margin-bottom:10px}
+    .doc ul{padding-left:18px;color:var(--muted);font-size:.88rem}
+    .doc li{margin:5px 0}
+    .doc-note{margin-top:20px;color:var(--muted);font-size:.84rem;text-align:center}
+    .faq-list{max-width:850px;margin:auto;display:grid;gap:11px}
+    details{border:1px solid var(--line);border-radius:14px;background:#fff;padding:17px 20px}
+    summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:15px}
+    summary:after{content:"+";color:#376bd0;font-size:1.25rem}
+    details[open] summary:after{content:"−"}
+    details p{color:var(--muted);font-size:.91rem;margin-top:12px}
+    .contact{background:linear-gradient(125deg,#0d1727,#1a3152);color:#fff}
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:start}
+    .contact-copy h2{font-size:clamp(2rem,4vw,3rem);line-height:1.15;margin:13px 0}
+    .contact-copy p{color:#bdc9da}
+    .contact-info{margin-top:28px;display:grid;gap:14px}
+    .contact-info a,.contact-info div{color:#dbe5f2}
+    .contact-form{background:#fff;color:var(--ink);padding:28px;border-radius:22px;box-shadow:0 25px 70px #0003}
+    .contact-form h3{font-size:1.35rem;margin-bottom:5px}
+    .form-intro{color:var(--muted);font-size:.86rem;margin-bottom:20px}
+    .field{margin-bottom:14px}
+    .field label{display:block;font-size:.84rem;font-weight:700;margin-bottom:6px}
+    .field input,.field select,.field textarea{width:100%;border:1px solid #dce3ed;border-radius:10px;padding:12px 13px;background:#fbfcfe;color:var(--ink);outline:none}
+    .field input:focus,.field select:focus,.field textarea:focus{border-color:#6e95e7;box-shadow:0 0 0 3px #4779df18}
+    .field textarea{min-height:95px;resize:vertical}
+    .contact-form .btn{width:100%;border:0}
+    .form-note{font-size:.75rem;color:var(--muted);margin-top:10px}
+    footer{background:#080f1b;color:#aebbd0;padding:30px 0}
+    .footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+    .footer-row strong{color:#fff;font-family:Manrope}
+    .footer-links{display:flex;gap:19px;flex-wrap:wrap;font-size:.86rem}
+    .footer-links a:hover{color:var(--cyan)}
+    .float-wa{position:fixed;right:20px;bottom:20px;z-index:60;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#20bd69;color:#fff;font-size:1.55rem;box-shadow:0 12px 28px #0003}
+    .disclaimer{font-size:.76rem;color:#8390a3;margin-top:15px}
+    @media(max-width:900px){.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-grid{gap:35px;padding:75px 0}.hero-card{max-width:600px}.service-grid,.docs-grid{grid-template-columns:repeat(2,1fr)}.why-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:650px){.container{width:calc(100% - 32px)}.nav{height:68px}.menu{display:block}.navlinks{display:none;position:absolute;top:68px;left:16px;right:16px;background:#14243b;border:1px solid #ffffff22;border-radius:14px;padding:12px;flex-direction:column;align-items:stretch;gap:0}.navlinks.open{display:flex}.navlinks a{display:block;padding:10px}.nav>.btn{display:none}.hero-grid{padding:62px 0}.hero-copy{font-size:1rem}h1{letter-spacing:-1.5px}.section{padding:68px 0}.trust-grid{grid-template-columns:repeat(2,1fr)}.service-grid,.docs-grid,.steps,.why-grid{grid-template-columns:1fr}.service p{min-height:0}.ticks{grid-template-columns:1fr}.about-visual{min-height:300px}.contact-form{padding:21px}.footer-row{align-items:flex-start;flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+<header class="top">
+  <nav class="nav container" aria-label="Main navigation">
+    <a class="brand" href="#home"><span class="brand-icon">MP</span><span>MOHIT PRASAD<small>TAX · FINANCE · CONSULTANCY</small></span></a>
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+    <ul class="navlinks" id="navLinks">
+      <li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#process">Process</a></li><li><a href="#documents">Documents</a></li><li><a href="#faq">FAQs</a></li><li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-light" href="https://wa.me/918595366682" target="_blank" rel="noopener">WhatsApp ↗</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">New Delhi · Financial consultancy</span>
+      <h1>Clarity for your <span>tax & business</span> needs.</h1>
+      <p class="hero-copy">A straightforward place to discuss GST, income tax, accounting and business documentation requirements. Understand the process, documents and next steps before you proceed.</p>
+      <div class="actions"><a class="btn btn-primary" href="#services">Explore services →</a><a class="btn btn-light" href="#contact">Request a call</a></div>
+      <p class="hero-meta">Personalised discussion · Clear scope · Transparent communication</p>
+    </div>
+    <aside class="hero-card">
+      <div class="hero-card-top"><span>CONSULTANCY AREAS</span><span>01 / 06</span></div>
+      <h2>Support for everyday business essentials.</h2>
+      <div class="hero-service"><i>▤</i><span><strong>GST & ITR</strong><small>Tax filing and compliance support</small></span></div>
+      <div class="hero-service"><i>▦</i><span><strong>Accounts & TDS</strong><small>Records, payroll and tax documentation</small></span></div>
+      <div class="hero-service"><i>⌂</i><span><strong>Business setup</strong><small>Registration process and documentation</small></span></div>
+      <div class="hero-service"><i>₹</i><span><strong>Finance documentation</strong><small>Project reports and CMA data support</small></span></div>
+    </aside>
+  </div>
+</section>
+
+<div class="trust-strip"><div class="container trust-grid">
+  <div class="trust-item"><span>✓</span>Clear communication</div><div class="trust-item"><span>▤</span>Document guidance</div><div class="trust-item"><span>↗</span>Simple process</div><div class="trust-item"><span>⌖</span>New Delhi, India</div>
+</div></div>
+
+<section class="section" id="about"><div class="container about-grid">
+  <div class="about-visual"><span class="eyebrow">ABOUT THE CONSULTANCY</span><div><div class="big">MP</div><h3>Understand the numbers. Plan the next step.</h3><p>Practical support begins with understanding your actual requirement.</p></div></div>
+  <div class="about-copy"><span class="eyebrow">About</span><h2>A professional, clear and customer-focused approach.</h2>
+    <p>I'm Mohit Prasad, based in New Delhi. This consultancy website is designed to help individuals and businesses enquire about tax, GST, accounting and business documentation services.</p>
+    <p>Every case is different. The exact service, eligibility, documents, timeline and professional fees should be confirmed after discussing your requirement.</p>
+    <ul class="ticks"><li>Understand your requirement</li><li>Explain document needs</li><li>Discuss scope and fees</li><li>Agree on next steps</li></ul>
+  </div>
+</div></section>
+
+<section class="section services" id="services"><div class="container">
+  <div class="heading"><span class="eyebrow">Our services</span><h2>Consultancy services</h2><p>Choose a service to start an enquiry. Availability and scope are confirmed after reviewing your case.</p></div>
+  <div class="service-grid">
+    <article class="service"><div class="service-icon">▤</div><h3>GST Registration & Returns</h3><p>Guidance for GST registration, return filing and reconciliation requirements, as applicable.</p><a href="#contact" data-service="GST Registration & Returns">Enquire about GST →</a></article>
+    <article class="service"><div class="service-icon">₹</div><h3>Income Tax & ITR</h3><p>Income-tax return preparation and filing support based on your income and tax situation.</p><a href="#contact" data-service="Income Tax & ITR">Enquire about ITR →</a></article>
+    <article class="service"><div class="service-icon">▦</div><h3>Accounting & Bookkeeping</h3><p>Support with ledgers, bookkeeping, bank reconciliation and routine accounting records.</p><a href="#contact" data-service="Accounting & Bookkeeping">Enquire about accounts →</a></article>
+    <article class="service"><div class="service-icon">⌂</div><h3>Business Registration</h3><p>Initial guidance on business structure, registration options and related documentation.</p><a href="#contact" data-service="Business Registration">Enquire about registration →</a></article>
+    <article class="service"><div class="service-icon">▧</div><h3>Project Reports & CMA Data</h3><p>Documentation support for project reports and CMA data used in finance applications.</p><a href="#contact" data-service="Project Reports & CMA Data">Enquire about reports →</a></article>
+    <article class="service"><div class="service-icon">▥</div><h3>TDS & Payroll</h3><p>Support with TDS records, payroll information and related compliance documentation.</p><a href="#contact" data-service="TDS & Payroll">Enquire about TDS →</a></article>
+  </div>
+</div></section>
+
+<section class="section why"><div class="container">
+  <div class="heading"><span class="eyebrow">Why connect with us</span><h2>A process built around clarity.</h2><p>Good consultancy starts with clear expectations, not exaggerated promises.</p></div>
+  <div class="why-grid">
+    <article class="why-card"><span class="service-icon">◎</span><b>Requirement first</b><p>Understand the customer's situation before suggesting a service.</p></article>
+    <article class="why-card"><span class="service-icon">▤</span><b>Document checklist</b><p>Know which documents may be needed for the selected service.</p></article>
+    <article class="why-card"><span class="service-icon">₹</span><b>Scope & fee clarity</b><p>Discuss the work involved, applicable charges and timeline in advance.</p></article>
+    <article class="why-card"><span class="service-icon">↗</span><b>Clear updates</b><p>Keep communication straightforward during the agreed process.</p></article>
+  </div>
+</div></section>
+
+<section class="section" id="process"><div class="container">
+  <div class="heading"><span class="eyebrow">How it works</span><h2>Three simple steps to get started.</h2><p>Start with an enquiry. No commitment is required just to ask a question.</p></div>
+  <div class="steps">
+    <article class="step"><div class="num">01</div><h3>Share your requirement</h3><p>Tell us which service you need and whether it is for an individual or a business.</p></article>
+    <article class="step"><div class="num">02</div><h3>Review documents & scope</h3><p>Discuss relevant documents, eligibility, work scope, fees and expected timelines.</p></article>
+    <article class="step"><div class="num">03</div><h3>Confirm and proceed</h3><p>Proceed only after the responsibilities, service details and next steps are agreed.</p></article>
+  </div>
+</div></section>
+
+<section class="section docs" id="documents"><div class="container">
+  <div class="heading"><span class="eyebrow">Before you enquire</span><h2>Common document checklist</h2><p>These are examples only. The exact documents depend on your case and current requirements.</p></div>
+  <div class="docs-grid">
+    <article class="doc"><h3>GST enquiry</h3><ul><li>PAN details</li><li>Business and address details</li><li>Bank account proof, if applicable</li><li>Contact details</li></ul></article>
+    <article class="doc"><h3>Income Tax / ITR enquiry</h3><ul><li>PAN and relevant identity details</li><li>Form 16, if applicable</li><li>Income and investment records</li><li>Bank interest or other income details</li></ul></article>
+    <article class="doc"><h3>Accounting enquiry</h3><ul><li>Business profile</li><li>Sales and purchase records</li><li>Bank statements</li><li>Existing books or ledgers, if available</li></ul></article>
+  </div>
+  <p class="doc-note">Please do not send passwords, OTPs, full bank credentials or sensitive documents through this public website form.</p>
+</div></section>
+
+<section class="section" id="faq"><div class="container">
+  <div class="heading"><span class="eyebrow">FAQs</span><h2>Frequently asked questions</h2><p>Quick answers before you get in touch.</p></div>
+  <div class="faq-list">
+    <details><summary>How do I get a service quotation?</summary><p>Send your service requirement and a short description. The scope, documents, applicable fees and timeline can then be discussed before you decide.</p></details>
+    <details><summary>Can I enquire through WhatsApp?</summary><p>Yes. Use the WhatsApp button or the enquiry form below. The form opens WhatsApp with your enquiry message ready to send.</p></details>
+    <details><summary>Are the documents listed on this website final?</summary><p>No. They are general examples. The final checklist depends on the service, your circumstances and current applicable rules.</p></details>
+    <details><summary>Do you guarantee tax refunds, loan approvals or registration?</summary><p>No outcome can be guaranteed. Decisions such as approvals, refunds and registrations depend on the relevant authority, eligibility, documents and applicable law.</p></details>
+    <details><summary>When do I have to pay?</summary><p>Confirm the scope of work, fees, payment terms and any applicable government charges before authorising a service.</p></details>
+  </div>
+</div></section>
+
+<section class="section contact" id="contact"><div class="container contact-grid">
+  <div class="contact-copy"><span class="eyebrow">Contact us</span><h2>Tell us what you need help with.</h2><p>Send a short enquiry. We'll use it to understand your requirement and discuss the appropriate next step.</p>
+    <div class="contact-info"><a href="tel:+918595366682">☎ &nbsp;+91 85953 66682</a><a href="mailto:mohitparsad371@gmail.com">✉ &nbsp;mohitparsad371@gmail.com</a><div>⌖ &nbsp;New Delhi, India</div><a href="https://wa.me/918595366682" target="_blank" rel="noopener">◉ &nbsp;Chat on WhatsApp</a></div>
+  </div>
+  <form class="contact-form" id="enquiryForm">
+    <h3>Send an enquiry</h3><p class="form-intro">Fill in the details below. WhatsApp will open with your message.</p>
+    <div class="field"><label for="name">Your name *</label><input id="name" name="name" autocomplete="name" placeholder="Enter your name" required></div>
+    <div class="field"><label for="phone">Mobile number *</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" pattern="[0-9+() -]{8,18}" placeholder="Enter your mobile number" required></div>
+    <div class="field"><label for="service">Service required *</label><select id="service" name="service" required><option value="">Select a service</option><option>GST Registration & Returns</option><option>Income Tax & ITR</option><option>Accounting & Bookkeeping</option><option>Business Registration</option><option>Project Reports & CMA Data</option><option>TDS & Payroll</option><option>Other enquiry</option></select></div>
+    <div class="field"><label for="message">Briefly describe your requirement</label><textarea id="message" name="message" placeholder="Tell us what help you need (do not include confidential information)"></textarea></div>
+    <button class="btn btn-primary" type="submit">Continue on WhatsApp ↗</button>
+    <p class="form-note">Submitting opens WhatsApp; it does not send your information automatically. Review and press Send in WhatsApp.</p>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="container">
+  <div class="footer-row"><div><strong>Mohit Prasad</strong><br><small>Tax · Finance · Consultancy · New Delhi</small></div>
+    <div class="footer-links"><a href="#about">About</a><a href="#services">Services</a><a href="#faq">FAQs</a><a href="#contact">Contact</a><a href="https://www.linkedin.com/in/mohit-prasad-769316336" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/mohit_shah0002" target="_blank" rel="noopener">Instagram</a></div>
+  </div>
+  <p class="disclaimer">Information on this website is general and is not a substitute for case-specific professional or legal advice. Services, eligibility, fees and timelines must be confirmed before engagement. No approval, refund or outcome is guaranteed. © <span id="year"></span> Mohit Prasad. All rights reserved.</p>
+</div></footer>
+
+<a class="float-wa" href="https://wa.me/918595366682" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">✆</a>
+<script>
+  const menuBtn=document.getElementById("menuBtn");
+  const navLinks=document.getElementById("navLinks");
+  menuBtn.addEventListener("click",()=>{const open=navLinks.classList.toggle("open");menuBtn.setAttribute("aria-expanded",String(open));});
+  navLinks.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{navLinks.classList.remove("open");menuBtn.setAttribute("aria-expanded","false");}));
+  document.querySelectorAll("[data-service]").forEach(link=>link.addEventListener("click",()=>{document.getElementById("service").value=link.dataset.service;}));
+  document.getElementById("year").textContent=new Date().getFullYear();
+  document.getElementById("enquiryForm").addEventListener("submit",function(e){
+    e.preventDefault();
+    const name=document.getElementById("name").value.trim();
+    const phone=document.getElementById("phone").value.trim();
+    const service=document.getElementById("service").value;
+    const message=document.getElementById("message").value.trim();
+    const text=`Website Enquiry\nName: ${name}\nMobile: ${phone}\nService: ${service}\nRequirement: ${message || "Not specified"}`;
+    window.open("https://wa.me/918595366682?text="+encodeURIComponent(text),"_blank","noopener");
+  });
+</script>
+</body>
+</html>
